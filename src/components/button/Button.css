@@ -1,0 +1,64 @@
+/* Default CSS variable for border color — overridable via JS props */
+.btn {
+    --btn-border-color-top: rgba(255, 255, 255, 0.56);  /* default top border opacity */
+    --btn-border-color-bottom: rgba(255, 255, 255, 0.15); /* default bottom border opacity */
+
+    /* Layout */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+
+    /* Sizing */
+    width: 189.31px;
+    height: 55px;
+    border-radius: 8px;
+
+    /* Gradient Background — from bright blue → dark navy (matches Figma) */
+    background: linear-gradient(to bottom, #146EF5, #071A52);
+
+    /* Remove default border so we can use pseudo-element for gradient border */
+    border: none;
+    outline: none;
+
+    /* Typography */
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+
+    /* So the ::before pseudo-element renders correctly */
+    z-index: 0;
+}
+
+/* Gradient border via ::before pseudo-element */
+.btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 8px;
+    padding: 0.5px;  /* border thickness */
+
+    /* Uses CSS variable — override by passing borderColor prop */
+    background: linear-gradient(to bottom,
+        var(--btn-border-color, var(--btn-border-color-top)),
+        rgba(255, 255, 255, 0.15)
+    );
+
+    /* The mask trick: show gradient only on the border area */
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    z-index: -1;
+}
+
+/* When showBorder={false} is passed — hides the border pseudo-element */
+.btn--no-border::before {
+    display: none;
+}

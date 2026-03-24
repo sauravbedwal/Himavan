@@ -1,0 +1,98 @@
+.home2-container {
+    width: 100%;
+    height: 793px;
+    background: linear-gradient(to bottom, #146EF5, #071A52);
+    /* background-color: var(--bg-primary); */
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 58px;
+    gap: 16px;
+}
+
+.home2-content {
+    /* width: 594px; */
+    width: 660px;
+    padding: 214px 0 0 81px;
+}
+
+.home2-title {
+    color: var(--text-primary);
+    font-size: 80px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.home2-description {
+    color: var(--text-primary);
+    font-size: 24px;
+    font-weight: 500;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.home2-outerbox {
+    /* position: relative;
+    top: 0;
+    left: 160px; */
+    width: 904px;
+    height: 756px;
+    border-radius: 0 0 0 64px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+}
+
+.home2-innerbox1 {
+    margin: 0 0 89px 89px;
+    /* width: 780px; */
+    height: 666px;
+    border-radius: 0 0 0 56px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+}
+
+
+.home2-innerbox2 {
+    margin: 0 0 89px 89px;
+    /* width: 780px; */
+    height: 576px;
+    border-radius: 0 0 0 56px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+}
+
+.home2-innerbox3 {
+    margin: 26px 40px 89px 89px;
+    /* width: 441px; */
+    height: 460px;
+    border-radius: 56px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/* .home2-innerbox3 {
+    margin: 0 0 89px 89px;
+    width: 780px;
+    height: 460px;
+    border-radius: 0 0 0 56px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+}
+
+.home2-innerbox4 {
+    margin: 0 0 89px 89px;
+    width: 441px;
+    height: 370px;
+    border-radius: 56px;
+    background-color: #146EF54D;
+    border: 1px solid #146EF5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
