@@ -1,0 +1,126 @@
+.footer-section {
+    width: 100%;
+    background-color: var(--bg-primary);
+    padding: var(--section-padding);
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-cta {
+    width: 100%;
+    max-width: 1200px;
+    background: linear-gradient(to right, var(--accent-blue), #071A52);
+    border-radius: 40px;
+    padding: clamp(40px, 8vw, 80px);
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.cta-title {
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+
+.footer-bottom {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-info {
+    max-width: 400px;
+}
+
+.footer-email {
+    color: var(--text-primary);
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 600;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.footer-credit {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-links-social {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icon {
+    color: var(--text-primary);
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.social-icon:hover {
+    opacity: 1;
+}
+
+.bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.bottom-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.bottom-links a:hover {
+    color: var(--text-primary);
+}
+
+.footer-copyright {
+    width: 100%;
+    max-width: 1200px;
+    padding-top: 40px;
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 60px;
+    }
+    
+    .footer-links-social {
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .bottom-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,62 @@
+.audit-section {
+    width: 100%;
+    background-color: var(--bg-primary);
+    padding: var(--section-padding);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.audit-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.audit-title {
+    color: var(--text-primary);
+    margin-bottom: 30px;
+}
+
+.audit-subtitle {
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.audit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.audit-card {
+    background-color: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: clamp(30px, 5vw, 40px);
+}
+
+.card-title {
+    color: var(--text-primary);
+    margin-bottom: 20px;
+}
+
+.card-description {
+    color: var(--text-secondary);
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+    .audit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .audit-card {
+        padding: 24px;
+    }
+}

@@ -7,3 +7,21 @@
     padding: 35px 68px 20px 68px;
 
 }
+
+
+/* .navbar-container {
+    background-color: var(--bg-primary) !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: clamp(20px, 4vw, 35px) clamp(20px, 6vw, 68px);
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .navbar-container {
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 15px;
+    }
+} */
