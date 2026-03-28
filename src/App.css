@@ -182,3 +182,10 @@
     border-right-color: var(--border);
   }
 } */
+
+.footer-pricing-wrapper {
+  width: 100%;
+  background: linear-gradient(180deg, #041D45 0%, #041632 100%);
+  /* background: linear-gradient(180deg, #000000 0%, #041D45 400px, #041632 100%); */
+
+}

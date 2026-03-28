@@ -6,7 +6,7 @@ import Home2 from './components/home2/Home2'
 import AuditDetails from './components/audit/AuditDetails'
 import Process from './components/process/Process'
 import Pricing from './components/pricing/Pricing'
-// import Footer from './components/footer/Footer'
+import Footer from './components/footer/Footer'
 
 function App() {
   return (
@@ -16,8 +16,10 @@ function App() {
       <Home2 />
       <AuditDetails />
       <Process />
+    <div className="footer-pricing-wrapper">
       <Pricing />
-      {/* <Footer /> */}
+      <Footer />
+    </div>
     </>
   )
 }

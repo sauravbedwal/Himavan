@@ -32,29 +32,32 @@ const Pricing = () => {
     ];
 
     return (
-        <section className="pricing-section">
-            <div className="pricing-header">
-                <h2 className="pricing-title">Make the right product decisions, early</h2>
-                <p className="pricing-subtitle">A focused audit to help you move forward with clarity</p>
-            </div>
-            <div className="pricing-container">
-                {plans.map((plan, index) => (
-                    <div key={index} className={`pricing-card ${plan.recommended ? 'recommended' : ''}`}>
-                        {plan.recommended && <div className="recommended-badge">Complete Clarity Audit ⭐</div>}
-                        <h3 className="plan-name">{plan.name}</h3>
-                        <div className="plan-price">{plan.price}</div>
-                        <p className="plan-subtitle">{plan.subtitle}</p>
-                        <ul className="plan-features">
-                            {plan.features.map((feature, fIndex) => (
-                                <li key={fIndex} className="feature-item">
-                                    <span className="check-icon">✓</span> {feature}
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-                ))}
-            </div>
-        </section>
+        <>
+            <div className="pricing-wrapper"></div>
+            <section className="pricing-section">
+                <div className="pricing-header">
+                    <h2 className="pricing-title">Make the right product decisions, early</h2>
+                    <p className="pricing-subtitle">A focused audit to help you move forward with clarity</p>
+                </div>
+                <div className="pricing-container">
+                    {plans.map((plan, index) => (
+                        <div key={index} className={`pricing-card ${plan.recommended ? 'recommended' : ''}`}>
+                            {plan.recommended && <div className="recommended-badge">Complete Clarity Audit ⭐</div>}
+                            <h3 className="plan-name">{plan.name}</h3>
+                            <div className="plan-price">{plan.price}</div>
+                            <p className="plan-subtitle">{plan.subtitle}</p>
+                            <ul className="plan-features">
+                                {plan.features.map((feature, fIndex) => (
+                                    <li key={fIndex} className="feature-item">
+                                        <span className="check-icon">✓</span> {feature}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    ))}
+                </div>
+            </section>
+        </>
     );
 };
 
