@@ -1,15 +1,21 @@
 .audit-section {
     width: 100%;
     background-color: var(--bg-primary);
-    padding: var(--section-padding);
+    padding: 200px 189px 258px 189px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    border-radius: 30px 30px 0 0;
 }
 
 .audit-header {
     text-align: center;
-    margin-bottom: 60px;
+    margin-bottom: 128px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background: cornflowerblue; */
 }
 
 .audit-title {
@@ -19,20 +25,33 @@
 
 .audit-subtitle {
     color: var(--text-secondary);
-    max-width: 800px;
+    /* max-width: 800px;
     margin-left: auto;
-    margin-right: auto;
+    margin-right: auto; */
+    max-width: 56%;
 }
 
-.audit-grid {
+/* .audit-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
     width: 100%;
     max-width: 1200px;
+} */
+
+.audit-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex-wrap: wrap;
 }
 
-.audit-card {
+.audit-img {
+    display: flex;
+    gap: 18px;
+}
+
+/* .audit-card {
     background-color: #121212;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 24px;
@@ -46,7 +65,7 @@
 
 .card-description {
     color: var(--text-secondary);
-}
+} */
 
 /* Responsiveness */
 @media (max-width: 1024px) {

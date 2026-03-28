@@ -25,27 +25,23 @@ const Home2 = () => {
                 />
             </div>
 
-            {/* RIGHT: outerbox contains wave layers + original inner box structure */}
-            <div className="home2-outerbox">
+            {/* RIGHT PANEL — clips all rays, flex:1 fills remaining space */}
+            <div className="home2-right">
+                <div className="home2-right-wrapper">
+                    {/* 5 rays staggered evenly — always one at each stage of expansion */}
+                    <div className="logo-ray ray1"></div>
+                    <div className="logo-ray ray2"></div>
+                    <div className="logo-ray ray3"></div>
+                    <div className="logo-ray ray4"></div>
+                    <div className="logo-ray ray5"></div>
 
-                {/* 6 wave divs — expand & fade in infinite loop (negative delays = continuous) */}
-                <div className="wave"></div>
-                <div className="wave"></div>
-                <div className="wave"></div>
-                <div className="wave"></div>
-                <div className="wave"></div>
-                <div className="wave"></div>
-
-                {/* Original staircase structure — sits above waves via z-index */}
-                <div className="home2-innerbox1">
-                    <div className="home2-innerbox2">
-                        <div className="home2-innerbox3">
-                            <img src={whiteImg} alt="whiteImg" />
-                        </div>
+                    {/* Static centre logo box */}
+                    <div className="home2-logo-box">
+                        <img src={whiteImg} alt="logo" />
                     </div>
                 </div>
-
             </div>
+
         </div>
     );
 };
