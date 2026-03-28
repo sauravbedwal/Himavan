@@ -1,5 +1,5 @@
 import "./Process.css";
-
+import processImg from "../../assets/icons/processImg.svg";
 const Process = () => {
     const processSteps = [
         {
@@ -27,7 +27,7 @@ const Process = () => {
                             <p className="step-description">{step.description}</p>
                         </div>
                         <div className="step-image-container">
-                            <div className="step-image-placeholder"></div>
+                            <img src={processImg} alt="processImg" />
                         </div>
                     </div>
                 ))}
