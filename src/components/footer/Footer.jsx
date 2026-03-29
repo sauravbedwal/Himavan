@@ -1,14 +1,17 @@
-import "./Footer.css";
+// import LogoRaysAnimation from "../common/LogoRaysAnimation";
 import Button from "../button/Button";
+import "./Footer.css";
 
 const Footer = () => {
     return (
         <footer className="footer-section">
             <div className="footer-cta">
+                {/* <LogoRaysAnimation> */}
                 <div className="cta-content">
                     <h2 className="cta-title">Design transformation, built for scale</h2>
                     <Button label="More About Himavan" width="220px" background="#ffffff" color="#121212" />
                 </div>
+                {/* </LogoRaysAnimation> */}
             </div>
             <div className="footer-bottom">
                 <div className="footer-info">

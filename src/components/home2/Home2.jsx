@@ -1,7 +1,7 @@
 import "./Home2.css";
 import Button from "../button/Button";
 import whiteImg from "../../assets/icons/whiteImg.svg";
-
+import LogoRaysAnimation from "../common/LogoRaysAnimation";
 const Home2 = () => {
     return (
         <div className="home2-container">
@@ -25,21 +25,27 @@ const Home2 = () => {
                 />
             </div>
 
-            {/* RIGHT PANEL — clips all rays, flex:1 fills remaining space */}
-            <div className="home2-right">
+            {/* OLD RIGHT PANEL — clips all rays, flex:1 fills remaining space */}
+            {/* <div className="home2-right">
                 <div className="home2-right-wrapper">
-                    {/* 5 rays staggered evenly — always one at each stage of expansion */}
                     <div className="logo-ray ray1"></div>
                     <div className="logo-ray ray2"></div>
                     <div className="logo-ray ray3"></div>
                     <div className="logo-ray ray4"></div>
                     <div className="logo-ray ray5"></div>
 
-                    {/* Static centre logo box */}
                     <div className="home2-logo-box">
                         <img src={whiteImg} alt="logo" />
                     </div>
                 </div>
+            </div> */}
+            {/* RIGHT PANEL — now using shared animation component */}
+            <div className="home2-right">
+                <LogoRaysAnimation>
+                    <div className="home2-logo-box">
+                        <img src={whiteImg} alt="logo" />
+                    </div>
+                </LogoRaysAnimation>
             </div>
 
         </div>

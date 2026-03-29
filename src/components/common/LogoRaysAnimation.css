@@ -1,0 +1,81 @@
+.logo-rays-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.logo-rays-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-rays-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-ray {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 220px;
+    height: 220px;
+    border-radius: 40px;
+    transform: translate(-50%, -50%) scale(1);
+    transform-origin: center center;
+
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(20, 110, 245, 0.28);
+
+    will-change: opacity, transform;
+    pointer-events: none;
+    z-index: 1;
+
+    animation: rayPulse 10s ease-out infinite;
+}
+
+.logo-ray.ray1 {
+    animation-delay: 0s;
+}
+
+.logo-ray.ray2 {
+    animation-delay: -2s;
+}
+
+.logo-ray.ray3 {
+    animation-delay: -4s;
+}
+
+.logo-ray.ray4 {
+    animation-delay: -6s;
+}
+
+.logo-ray.ray5 {
+    animation-delay: -8s;
+}
+
+@keyframes rayPulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.9;
+    }
+
+    85% {
+        transform: translate(-50%, -50%) scale(4.4);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(4.4);
+        opacity: 0;
+    }
+}

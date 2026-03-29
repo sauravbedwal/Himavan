@@ -39,18 +39,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    /* justify-content: flex-end; */
-    /* Move to right */
-    /* padding-right: 147px; */
-    /* Gap from right edge */
     overflow: hidden;
 }
-
-/* .home2-right-wrapper {
-    position: relative;
-    width: 220px;
-    height: 220px;
-} */
 
 /* ─── CENTER LOGO BOX ─────────────────────────────────────────── */
 .home2-logo-box {
@@ -72,23 +62,12 @@
     object-fit: contain;
 }
 
-/* ─── RAYS ────────────────────────────────────────────────────────
-   KEY INSIGHT FOR SEAMLESS LOOP:
-   Instead of each ray having its own keyframe starting at a
-   pre-scaled position, we use ONE shared keyframe (rayPulse)
-   that goes 1 → BIG → fade, and stagger each ray by
-   (duration / numRays) so they're always evenly spread.
 
-   With 5 rays and 4s duration → 0.8s apart.
-   At any moment, one ray is always near scale(1) (just started),
-   one is mid-expand, one is nearly faded — perfectly continuous,
-   zero gap or jerk.
-──────────────────────────────────────────────────────────────── */
+/* 
 .logo-ray {
     position: absolute;
     top: 50%;
     left: 50%;
-    /* Base size matches logo box */
     width: 220px;
     height: 220px;
     border-radius: 40px;
@@ -102,11 +81,9 @@
     pointer-events: none;
     z-index: 1;
 
-    /* All rays share the same keyframe, just staggered */
     animation: rayPulse 10s ease-out infinite;
 }
 
-/* Stagger: 6s / 5 rays = 1.2s apart */
 .logo-ray.ray1 {
     animation-delay: 0s;
 }
@@ -115,7 +92,6 @@
     animation-delay: -2s;
 }
 
-/* negative = already mid-cycle at start */
 .logo-ray.ray3 {
     animation-delay: -4s;
 }
@@ -128,16 +104,6 @@
     animation-delay: -8s;
 }
 
-/* ─── SINGLE KEYFRAME ─────────────────────────────────────────────
-   Each ray:
-     0%  → scale(1)   opacity 0.9  (just appeared at logo size)
-    85%  → scale(3.4) opacity 0    (expanded to ~75% of screen, faded out)
-   100%  → scale(1)   opacity 0    (invisible snap back, ready to loop)
-
-   scale(3.4) on a 220px box = ~748px wide which on the right
-   panel (~700px wide) covers ~100% of the panel = 50% of screen.
-   Increase to scale(4) for even more coverage.
-──────────────────────────────────────────────────────────────── */
 @keyframes rayPulse {
     0% {
         transform: translate(-50%, -50%) scale(1);
@@ -153,4 +119,4 @@
         transform: translate(-50%, -50%) scale(4.4);
         opacity: 0;
     }
-}
+} */

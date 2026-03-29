@@ -13,12 +13,12 @@
 
 .pricing-header {
     text-align: center;
-    margin-bottom: 60px;
+    margin-bottom: 90px;
 }
 
 .pricing-title {
     color: var(--text-primary);
-    margin-bottom: 20px;
+    margin-bottom: 12px;
 }
 
 .pricing-subtitle {
@@ -27,19 +27,22 @@
 
 .pricing-container {
     width: 100%;
-    max-width: 1000px;
+    /* max-width: 1000px; */
+    max-width: 840px;
     display: flex;
     justify-content: center;
+    align-items: flex-start;
     gap: 30px;
 }
 
 .pricing-card {
     flex: 1;
-    background-color: #121212;
+    background-color: #ffffff;
     /* Darker background to match theme */
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 24px;
-    padding: clamp(30px, 5vw, 40px);
+    /* border: 1px solid rgba(255, 255, 255, 0.1); */
+    border-radius: 16px;
+    /* padding: clamp(30px, 5vw, 40px); */
+    padding: 47px 32px 84px 32px;
     display: flex;
     flex-direction: column;
     position: relative;
@@ -51,8 +54,19 @@
 }
 
 .pricing-card.recommended {
-    border: 2px solid var(--accent-blue);
-    background-color: #161616;
+    /* border: 2px solid var(--accent-blue);
+    background-color: #161616; */
+    padding-top: 22px;
+}
+
+.recommended-plan {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+}
+
+.recommended-icon {
+    width: 79px;
 }
 
 .recommended-badge {
@@ -70,23 +84,23 @@
 }
 
 .plan-name {
-    color: var(--text-primary);
+    color: #0B172D;
     font-size: 20px;
     font-weight: 600;
-    margin-bottom: 10px;
+    margin-bottom: 30px;
 }
 
 .plan-price {
-    color: var(--text-primary);
+    color: #0B172D;
     font-size: clamp(28px, 5vw, 44px);
     font-weight: 700;
-    margin-bottom: 10px;
+    margin-bottom: 18px;
 }
 
 .plan-subtitle {
-    color: var(--text-secondary);
+    color: #0B172D;
     font-size: 14px;
-    margin-bottom: 30px;
+    margin-bottom: 36px;
 }
 
 .plan-features {
@@ -96,14 +110,17 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
+    max-width: 309px;
 }
 
 .feature-item {
-    color: var(--text-secondary);
+    color: #0B172D;
     font-size: 15px;
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #CDCDCD;
 }
 
 .check-icon {

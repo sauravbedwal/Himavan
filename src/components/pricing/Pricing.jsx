@@ -1,5 +1,7 @@
 import "./Pricing.css";
 import Button from "../button/Button";
+import checkIcon from "../../assets/icons/checkIcon.svg";
+import recommended from "../../assets/icons/recommended.svg";
 
 const Pricing = () => {
     const plans = [
@@ -42,14 +44,25 @@ const Pricing = () => {
                 <div className="pricing-container">
                     {plans.map((plan, index) => (
                         <div key={index} className={`pricing-card ${plan.recommended ? 'recommended' : ''}`}>
-                            {plan.recommended && <div className="recommended-badge">Complete Clarity Audit ⭐</div>}
-                            <h3 className="plan-name">{plan.name}</h3>
+
+                            {plan.recommended &&
+                                <div className="recommended-plan">
+                                    <h3 className="plan-name">{plan.name}⭐</h3>
+                                    <img src={recommended} alt="recommended" className="recommended-icon" />
+                                    {/* <div className="">Complete Clarity Audit</div> */}
+
+                                </div>}
+                            {!plan.recommended &&
+                                <h3 className="plan-name">{plan.name}</h3>
+                            }
                             <div className="plan-price">{plan.price}</div>
                             <p className="plan-subtitle">{plan.subtitle}</p>
                             <ul className="plan-features">
                                 {plan.features.map((feature, fIndex) => (
                                     <li key={fIndex} className="feature-item">
-                                        <span className="check-icon">✓</span> {feature}
+                                        {/* <span className="check-icon">✓</span> */}
+                                        <img src={checkIcon} alt="checkIcon" />
+                                        {feature}
                                     </li>
                                 ))}
                             </ul>
