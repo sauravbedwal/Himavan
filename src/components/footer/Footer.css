@@ -8,37 +8,69 @@
     align-items: center;
 }
 
+.footer-cta-wrapper {
+    width: 100%;
+    height: 1200px;
+    /* height: 500px;
+    position: relative;
+    display: flex;
+    align-items: center; */
+}
+
 .footer-cta {
     width: 100%;
-    max-width: 1200px;
-    border-radius: 40px;
-    padding: clamp(40px, 8vw, 80px);
-    margin-bottom: 80px;
+    /* padding: 80px 0;
+    margin-bottom: 0; */
+    padding: 73px 0 59px 0;
+    /* margin-bottom: 80px; */
     display: flex;
     justify-content: center;
     text-align: center;
     position: relative;
     overflow: hidden;
+    background: linear-gradient(90deg, rgba(20, 110, 245, 0) 0%, rgba(20, 110, 245, 0.28) 15%, rgba(20, 110, 245, 0.7) 50%, rgba(20, 110, 245, 0.28) 85%, rgba(20, 110, 245, 0) 100%);
+    backdrop-filter: blur(20px);
+}
+
+/* .footer-cta-wrapper .logo-ray {
+    --ray-width: 1400px;
+    --ray-height: 280px;
+    --ray-radius: 140px;
+} */
+
+.footer-container {
+    margin-top: 140px;
+    height: 307px;
+    width: 100%;
+    max-width: 1284px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .cta-content {
     position: relative;
     z-index: 10;
+    max-width: 46%;
 }
 
 .cta-title {
     color: #ffffff;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
+    font-size: 56px;
+    font-weight: 600;
 }
 
 .footer-bottom {
     width: 100%;
-    max-width: 1200px;
+    /* max-width: 1200px; */
+    max-width: 1284px;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    padding-bottom: 60px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    /* padding-bottom: 60px; */
+    /* border-bottom: 1px solid rgba(255, 255, 255, 0.1); */
 }
 
 .footer-info {
@@ -69,7 +101,7 @@
 
 .social-icons {
     display: flex;
-    gap: 20px;
+    gap: 16px;
 }
 
 .social-icon {
@@ -86,7 +118,7 @@
 
 .bottom-links {
     display: flex;
-    gap: 20px;
+    gap: 16px;
 }
 
 .bottom-links a {
@@ -102,11 +134,20 @@
 
 .footer-copyright {
     width: 100%;
-    max-width: 1200px;
-    padding-top: 40px;
-    text-align: center;
+    /* max-width: 1200px; */
+    max-width: 1284px;
+    /* padding-top: 40px; */
+    /* text-align: center; */
     color: var(--text-secondary);
     font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-copyright span {
+    color: #EFEEEC;
 }
 
 /* Responsiveness */
